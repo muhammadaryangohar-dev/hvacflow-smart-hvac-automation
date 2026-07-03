@@ -1,0 +1,14 @@
+# Environment & secrets
+.env
+*.env
+credentials.json
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# n8n local data (if you ever run n8n locally in this folder)
+.n8n/
+n8n-data/
